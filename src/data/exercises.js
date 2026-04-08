@@ -1,0 +1,186 @@
+export const EXERCISES = {
+  menstruation: {
+    focus: 'Dinlenme & Restorasyon',
+    focusDesc: 'Vücudunuz yenileniyor. Zorlamak yerine destekleyin — hafif hareket enerji verir, yoğun antrenman tüketir.',
+    recommended: [
+      {
+        name: 'Yin Yoga',
+        emoji: '🧘',
+        duration: '20–40 dk',
+        intensity: 'Çok Hafif',
+        benefit: 'Kas gerginliğini azaltır, kramp ağrısını hafifletir.',
+      },
+      {
+        name: 'Yavaş Yürüyüş',
+        emoji: '🚶',
+        duration: '20–30 dk',
+        intensity: 'Hafif',
+        benefit: 'Kan dolaşımını destekler, ruh halini iyileştirir.',
+      },
+      {
+        name: 'Nefes & Meditasyon',
+        emoji: '🌬️',
+        duration: '10–20 dk',
+        intensity: 'Çok Hafif',
+        benefit: 'Kortizolü düşürür, hormon dengesini destekler.',
+      },
+      {
+        name: 'Hafif Esneme',
+        emoji: '🤸',
+        duration: '15–25 dk',
+        intensity: 'Hafif',
+        benefit: 'Pelvik kasları rahatlatır, esnekliği korur.',
+      },
+    ],
+    avoid: [
+      'HIIT ve yüksek yoğunluklu interval antrenman',
+      'Ağır yük kaldırma',
+      'Uzun mesafe koşu',
+      'Yoğun grup dersleri',
+    ],
+    tip: '💡 Adet ağrısı varsa karın bölgesine sıcak uygulama + yin yoga kombinasyonu oldukça etkilidir.',
+  },
+
+  follicular: {
+    focus: 'Enerji Yükseliyor',
+    focusDesc: 'Östrojen yükseldikçe enerji ve motivasyon artar. Yeni hareketler denemek için ideal zaman.',
+    recommended: [
+      {
+        name: 'Pilates',
+        emoji: '🏋️',
+        duration: '30–45 dk',
+        intensity: 'Orta',
+        benefit: 'Core güçlendirir, östrojeni destekleyen hormon salgısını artırır.',
+      },
+      {
+        name: 'Hafif Koşu',
+        emoji: '🏃',
+        duration: '20–40 dk',
+        intensity: 'Orta',
+        benefit: 'Kardiyovasküler sağlık, dopamin ve serotonin artışı.',
+      },
+      {
+        name: 'Dans',
+        emoji: '💃',
+        duration: '30–45 dk',
+        intensity: 'Orta',
+        benefit: 'Koordinasyon, ruh hali ve özgüven artışı.',
+      },
+      {
+        name: 'Bisiklet',
+        emoji: '🚴',
+        duration: '30–50 dk',
+        intensity: 'Orta',
+        benefit: 'Alt vücut güçlendirme, düşük eklem yükü.',
+      },
+      {
+        name: 'Fonksiyonel Antrenman',
+        emoji: '💪',
+        duration: '30–40 dk',
+        intensity: 'Orta–Yüksek',
+        benefit: 'Günlük hareketleri destekler, metabolizmayı hızlandırır.',
+      },
+    ],
+    avoid: [
+      'Maksimum yük ile ağırlık antrenmanı (henüz erken)',
+      'Yorgunluk hissini görmezden gelme',
+    ],
+    tip: '💡 Bu fazda yeni bir spor denemek için en iyi dönemdesiniz. Vücut öğrenmeye açık.',
+  },
+
+  ovulation: {
+    focus: 'Zirve Performans',
+    focusDesc: 'Östrojen ve LH zirvede — güç, dayanıklılık ve koordinasyonunuz en yüksek seviyede. Her şeyi zorlayabilirsiniz.',
+    recommended: [
+      {
+        name: 'HIIT',
+        emoji: '🔥',
+        duration: '20–35 dk',
+        intensity: 'Yüksek',
+        benefit: 'Maksimum yağ yakımı, kardiyovasküler zirve performansı.',
+      },
+      {
+        name: 'Ağırlık Antrenmanı',
+        emoji: '🏋️',
+        duration: '40–60 dk',
+        intensity: 'Yüksek',
+        benefit: 'Kas gelişimi — östrojen kas onarımını hızlandırır.',
+      },
+      {
+        name: 'Sprint & Koşu',
+        emoji: '🏃',
+        duration: '30–45 dk',
+        intensity: 'Yüksek',
+        benefit: 'Hız ve güç zirvede, kişisel rekor zamanı.',
+      },
+      {
+        name: 'Grup Dersleri',
+        emoji: '🤝',
+        duration: '45–60 dk',
+        intensity: 'Orta–Yüksek',
+        benefit: 'Sosyal enerji yüksek, grup motivasyonu ideal.',
+      },
+      {
+        name: 'Yüzme',
+        emoji: '🏊',
+        duration: '30–45 dk',
+        intensity: 'Orta–Yüksek',
+        benefit: 'Tüm vücut antrenmanı, eklem dostu.',
+      },
+    ],
+    avoid: [
+      'Aşırı yorgunluğu görmezden gelme',
+      'Isınmayı atlamak (yaralanma riski biraz daha yüksek)',
+    ],
+    tip: '💡 Kişisel rekor kırmak için en uygun zaman bu fazdır. Vücudunuz zirvede.',
+  },
+
+  luteal: {
+    focus: 'Yavaşlama & İçe Dönüş',
+    focusDesc: 'Progesteron yükselirken vücut dinlenmeye yönelir. Hafif egzersiz PMS belirtilerini azaltır, yoğun antrenman kötüleştirir.',
+    recommended: [
+      {
+        name: 'Yürüyüş',
+        emoji: '🚶',
+        duration: '30–45 dk',
+        intensity: 'Hafif',
+        benefit: 'Kortizolü düşürür, ruh halini dengeler.',
+      },
+      {
+        name: 'Pilates',
+        emoji: '🧘',
+        duration: '30–40 dk',
+        intensity: 'Hafif–Orta',
+        benefit: 'Core güçlendirir, şişkinliği azaltır.',
+      },
+      {
+        name: 'Yüzme',
+        emoji: '🏊',
+        duration: '20–35 dk',
+        intensity: 'Hafif–Orta',
+        benefit: 'Vücut ağırlığını taşımadan hareket, rahatlatıcı.',
+      },
+      {
+        name: 'Hafif Yoga',
+        emoji: '🧘',
+        duration: '20–40 dk',
+        intensity: 'Hafif',
+        benefit: 'Stresi azaltır, progesteronu destekler.',
+      },
+      {
+        name: 'Esneme & Foam Roller',
+        emoji: '🤸',
+        duration: '15–25 dk',
+        intensity: 'Çok Hafif',
+        benefit: 'Kas gerginliğini çözer, toparlanmayı hızlandırır.',
+      },
+    ],
+    avoid: [
+      'HIIT ve yoğun interval antrenman',
+      'Ağır yük kaldırma (özellikle son luteal günlerinde)',
+      'Aşırı cardio (kortizol artırır, PMS\'i kötüleştirir)',
+      'Dinlenme ihtiyacını görmezden gelme',
+    ],
+    tip: '💡 Bu fazda egzersiz yapmak istemiyorsanız bu tamamen normaldir. Hafif yürüyüş bile yeterli.',
+  },
+};
